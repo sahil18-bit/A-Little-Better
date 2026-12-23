@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+python-dotenv
+authlib
+httpx
+itsdangerous
+alembic
+pymysql
+cryptography
